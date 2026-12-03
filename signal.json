@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-03 18:14",
+  "updated_at": "2026-12-03 18:44",
   "default_theme": "dark",
   "title_chip": "市場晴雨指標",
   "status_chip": "逆風燈號 5 / 5",
   "status_chip_tone": "danger",
   "barometer": {
-    "score": 30,
+    "score": 32,
     "zone_index": 1,
     "weather_icon": "🌦️",
     "weather_label": "築底修復・止跌轉緩",
@@ -30,9 +30,9 @@
     },
     {
       "label": "市場環境溫度",
-      "value": "20.3 / 182.2%",
+      "value": "19.9 / 182.2%",
       "sub": "波動指標與信用水位",
-      "tone": "warn"
+      "tone": "good"
     }
   ],
   "track1": {
@@ -104,7 +104,7 @@
       25,
       25,
       40,
-      41
+      40
     ],
     "rotation_title": "資金輪動概覽 (%)",
     "rotation_sub": "正值偏強 · 負值承壓",
