@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-04 16:24",
+  "updated_at": "2026-12-04 19:04",
   "default_theme": "dark",
   "title_chip": "市場晴雨指標",
   "status_chip": "逆風燈號 5 / 5",
   "status_chip_tone": "danger",
   "barometer": {
-    "score": 12,
+    "score": 9,
     "zone_index": 0,
     "weather_icon": "⛈️",
     "weather_label": "暴風警戒",
     "action_label": "防禦避險・保留現金",
-    "action_short": "分批回補 ETF",
+    "action_short": "止跌不砍低",
     "tone": "danger",
     "summary": "多項總經與籌碼因子同步轉弱，建議優先守護本金、不急於左側抄底。"
   },
@@ -24,15 +24,15 @@
     },
     {
       "label": "買賣節奏建議",
-      "value": "分批回補 ETF",
-      "sub": "止跌訊號浮現 · 脫離紅燈啟動ETF分批建倉",
+      "value": "止跌不砍低",
+      "sub": "急跌初止不殺低 · ETF守底倉、破線股逢彈降載",
       "tone": "danger"
     },
     {
       "label": "市場環境溫度",
-      "value": "18.5 / 168.2%",
+      "value": "20.5 / 168.2%",
       "sub": "波動指標與信用水位",
-      "tone": "good"
+      "tone": "warn"
     }
   ],
   "track1": {
@@ -104,7 +104,7 @@
       45,
       25,
       80,
-      37
+      41
     ],
     "rotation_title": "資金輪動概覽 (%)",
     "rotation_sub": "正值偏強 · 負值承壓",
@@ -116,8 +116,8 @@
       "費半季線乖離"
     ],
     "rotation_values": [
-      -7.3,
-      -12.9,
+      -9.4,
+      -15.0,
       -16.8,
       -9.2,
       -9.8
