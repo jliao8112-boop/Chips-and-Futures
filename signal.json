@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-08 09:16",
+  "updated_at": "2026-12-08 09:46",
   "default_theme": "dark",
   "title_chip": "市場晴雨指標",
   "status_chip": "逆風燈號 5 / 5",
   "status_chip_tone": "danger",
   "barometer": {
-    "score": 10,
+    "score": 3,
     "zone_index": 0,
     "weather_icon": "⛈️",
     "weather_label": "暴風警戒",
     "action_label": "防禦避險・保留現金",
-    "action_short": "防禦減碼",
+    "action_short": "止跌不砍低",
     "tone": "danger",
     "summary": "多項總經與籌碼因子同步轉弱，建議優先守護本金、不急於左側抄底。"
   },
@@ -24,13 +24,13 @@
     },
     {
       "label": "買賣節奏建議",
-      "value": "防禦減碼",
-      "sub": "下跌進行中 · 逢彈減碼退現金、嚴禁抄底（宜等尾盤確認）",
+      "value": "止跌不砍低",
+      "sub": "急跌初止不殺低 · ETF守底倉、破線股逢彈降載（宜等尾盤確認）",
       "tone": "danger"
     },
     {
       "label": "市場環境溫度",
-      "value": "23.3 / 159.4%",
+      "value": "23.3 / 157.6%",
       "sub": "波動指標與信用水位",
       "tone": "warn"
     }
@@ -70,7 +70,7 @@
       "name": "大盤均線結構",
       "badge": "逆風",
       "tone": "danger",
-      "detail": "處於急殺後 10 日觀察窗（連站 5MA 僅 0 日）；大盤跌破 60MA 季線 (38,886 < 44,446)"
+      "detail": "處於急殺後 10 日觀察窗（連站 5MA 僅 0 日）；大盤跌破 60MA 季線 (38,831 < 44,445)"
     },
     {
       "name": "波動與信用環境",
@@ -88,7 +88,7 @@
       "name": "市場廣度與信用",
       "badge": "逆風",
       "tone": "danger",
-      "detail": "中小型股剪刀差惡化 (-16.7%)"
+      "detail": "中小型股剪刀差惡化 (-15.7%)"
     }
   ],
   "charts": {
@@ -101,9 +101,9 @@
       "市場波動強度"
     ],
     "stress_values": [
-      45,
       60,
-      81,
+      60,
+      82,
       47
     ],
     "rotation_title": "資金輪動概覽 (%)",
@@ -118,7 +118,7 @@
     "rotation_values": [
       -10.2,
       -21.4,
-      -16.7,
+      -15.7,
       -13.3,
       -18.3
     ]
