@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-12 18:22",
+  "updated_at": "2026-12-12 19:09",
   "default_theme": "dark",
   "title_chip": "市場晴雨指標",
   "status_chip": "逆風燈號 5 / 5",
   "status_chip_tone": "danger",
   "barometer": {
-    "score": 10,
+    "score": 6,
     "zone_index": 0,
     "weather_icon": "⛈️",
     "weather_label": "暴風警戒",
@@ -52,8 +52,8 @@
     "tone": "danger",
     "alloc": "0% (空頭鎖定)",
     "metric2_label": "外部動能",
-    "metric2_value": "+0.00% / +0.00%",
-    "metric2_tone": "neutral",
+    "metric2_value": "+4.24% / +2.07%",
+    "metric2_tone": "good",
     "reminder": "🚫 短週期倉位強制鎖定 0%！急殺谷底不追砍現貨，但未見 10:30 後爆量長下影線站穩日內均價線 (VWAP) 與櫃買翻紅前，嚴禁左側接刀搶反彈。",
     "state": "短週期：空頭重挫鎖定 / 嚴禁接刀】"
   },
@@ -64,7 +64,7 @@
       "name": "海外科技動能",
       "badge": "逆風",
       "tone": "danger",
-      "detail": "源頭報價連線異常 (Fail-Closed)"
+      "detail": "費半與 TSM ADR 雙破 60MA 季線頸線"
     },
     {
       "name": "大盤均線結構",
@@ -116,16 +116,16 @@
       "費半季線乖離"
     ],
     "rotation_values": [
-      0.0,
-      0.0,
+      8.6,
+      -10.9,
       -14.2,
-      0.0,
-      0.0
+      -18.2,
+      -15.6
     ]
   },
   "guidance": {
     "flow_title": "資金流向觀察",
-    "flow_text": "美股AI源頭數據連線異常 (Fail-Closed 警戒)｜無法取得美股費半 (^SOX) 與台積電 ADR 最新日線，已啟動 Fail-Closed 警示，請勿誤判為源頭安全。",
+    "flow_text": "AI源頭破季線頸線 ✕ 資金轉進低基期傳產/金融｜美股費半 (^SOX 距季線 -15.6%) 與台積電 ADR (距季線 -18.2%) 同步跌破 60MA 季線頸線；同時近 20 日鋼鐵代表相對大盤強弱 (RS: +8.6%) / 金融 (RS: -10.9%) 逆勢走強，提防高基期電子波段提款。",
     "hold": "13:15 尾盤確認破線優先去槓桿，保留 90% 以上現金",
     "cash": "🚫 嚴禁任何左側摸底，等待 VIX 降溫與融資清洗完畢",
     "rebound": "極高 (85% - 負乖離過大，急殺追砍極易砍在反彈最低點)"
