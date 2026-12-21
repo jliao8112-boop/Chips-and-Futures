@@ -1,36 +1,36 @@
 {
-  "updated_at": "2026-12-21 07:20",
+  "updated_at": "2026-12-21 11:07",
   "default_theme": "dark",
   "title_chip": "市場晴雨指標",
   "status_chip": "逆風燈號 5 / 5",
   "status_chip_tone": "danger",
   "barometer": {
-    "score": 19,
-    "zone_index": 0,
-    "weather_icon": "⛈️",
-    "weather_label": "暴風警戒",
-    "action_label": "防禦避險・保留現金",
+    "score": 28,
+    "zone_index": 1,
+    "weather_icon": "🌦️",
+    "weather_label": "築底修復・止跌轉緩",
+    "action_label": "防禦轉修復・分批回補市值ETF",
     "action_short": "止跌不砍低",
-    "tone": "danger",
-    "summary": "多項總經與籌碼因子同步轉弱，建議優先守護本金、不急於左側抄底。"
+    "tone": "warn",
+    "summary": "前期融資浮額已深度清洗且止跌訊號浮現，由崩盤警戒轉入築底修復帶；市值型 ETF 目標區間上調至 35%~50%（拉回貼近 5MA/21MA 分批承接、嚴禁追高），中小廣度未修復前主動個股維持 0%。"
   },
   "directive": "多維前兆共振或防禦防線已鎖定：嚴禁追高與左側盲目接刀，優先檢視持股 13:20 防守線，單日急殺破線 <= -6% 啟動提前逃生。",
   "kpis": [
     {
       "label": "建議總持股水位",
-      "value": "20% ~ 30%",
-      "sub": "市值ETF 20%~30% · 個股 0%｜上限：≤ 30%",
-      "tone": "danger"
+      "value": "35% ~ 50%",
+      "sub": "市值ETF 35%~50% (拉回分批・禁追高) · 個股 0%｜上限：≤ 50%",
+      "tone": "warn"
     },
     {
       "label": "買賣節奏建議",
       "value": "止跌不砍低",
       "sub": "急跌初止不殺低 · ETF守底倉、破線股逢彈降載",
-      "tone": "danger"
+      "tone": "warn"
     },
     {
       "label": "市場環境溫度",
-      "value": "17.4 / 158.8%",
+      "value": "17.4 / 161.3%",
       "sub": "波動指標與信用水位",
       "tone": "good"
     }
@@ -49,7 +49,7 @@
   "track2": {
     "title": "短期動態節奏",
     "badge": "中性因應",
-    "tone": "danger",
+    "tone": "warn",
     "alloc": "10% ~ 15% (常態輪動)",
     "metric2_label": "外部動能",
     "metric2_value": "+0.14% / -0.56%",
@@ -70,7 +70,7 @@
       "name": "大盤均線結構",
       "badge": "逆風",
       "tone": "danger",
-      "detail": "處於急殺後 10 日觀察窗（連站 5MA 僅 2 日）；大盤跌破 60MA 季線 (38,437 < 43,282)"
+      "detail": "大盤跌破 60MA 季線 (39,507 < 43,145)"
     },
     {
       "name": "波動與信用環境",
@@ -88,7 +88,7 @@
       "name": "市場廣度與信用",
       "badge": "逆風",
       "tone": "danger",
-      "detail": "中小型股剪刀差惡化 (-14.0%)；指數轉弱但 3 日融資逆勢大增 +39.2 億（散戶攤平風險）"
+      "detail": "中小型股剪刀差惡化 (-14.1%)"
     }
   ],
   "charts": {
@@ -103,7 +103,7 @@
     "stress_values": [
       40,
       25,
-      49,
+      40,
       35
     ],
     "rotation_title": "資金輪動概覽 (%)",
@@ -116,9 +116,9 @@
       "費半季線乖離"
     ],
     "rotation_values": [
-      -4.3,
-      -12.5,
-      -14.0,
+      -2.2,
+      -7.7,
+      -14.1,
       -10.3,
       -4.0
     ]
