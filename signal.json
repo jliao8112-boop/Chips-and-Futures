@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 18:06",
+  "updated_at": "2026-12-28 21:39",
   "default_theme": "dark",
   "title_chip": "市場晴雨指標",
   "status_chip": "逆風燈號 5 / 5",
@@ -30,7 +30,7 @@
     },
     {
       "label": "市場環境溫度",
-      "value": "17.2 / 154.0%",
+      "value": "17.1 / 152.8%",
       "sub": "波動指標與信用水位",
       "tone": "good"
     }
